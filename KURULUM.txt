@@ -1,0 +1,21 @@
+KUZGUN - Kurulum (Minecraft 1.21.11, Fabric)
+
+1) JDK 21 kur.
+2) https://fabricmc.net/develop/template/ adresinden proje indir:
+   - Minecraft surumu: 1.21.11
+   - Mojang Mappings secili olsun (Yarn secilirse build hata verir)
+   - "Split client and common sources" kapali olsun
+3) Bu zip'teki "src" klasorunu indirdigin projenin uzerine kopyala
+   (fabric.mod.json dosyasinin uzerine yazsin).
+4) Proje klasorunde calistir:  Windows: gradlew build   Linux/Mac: ./gradlew build
+5) Minecraft'a Fabric Loader 1.21.11 kur. build/libs icindeki .jar dosyasini
+   (sources olmayani) ve Fabric API (1.21.11) jar'ini mods klasorune at.
+
+Menu: Sag Shift
+Tuslar:  B = CrystalAura   K = AnchorAura   R = Offhand   V = Surround
+         N = StorageESP   J = PlayerESP   H = HoleESP   M = BaseFinder   U = HUD
+Config hazir: zip'teki config/kuzgun.properties dosyasini .minecraft/config
+klasorune kopyala (kopyalamazsan oyun ilk acilista ayni ayarlarla olusturur).
+
+NOT: Kod henuz derlenmedi ve oyunda denenmedi.
+Sadece tek oyunculu, kendi sunucun veya hileye izin veren sunucularda kullan.
